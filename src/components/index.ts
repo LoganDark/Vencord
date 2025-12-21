@@ -17,7 +17,6 @@ export * from "./Flex";
 export * from "./FormSwitch";
 export * from "./Grid";
 export * from "./Heading";
-export * from "./Heart";
 export * from "./Icons";
 export * from "./Link";
 export * from "./List";
