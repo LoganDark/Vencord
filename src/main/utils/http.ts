@@ -46,11 +46,6 @@ export async function checkedFetch(url: Url, options?: RequestInit) {
     throw new Error(message);
 }
 
-export async function fetchJson<T = any>(url: Url, options?: RequestInit) {
-    const res = await checkedFetch(url, options);
-    return res.json() as Promise<T>;
-}
-
 export async function fetchBuffer(url: Url, options?: RequestInit) {
     const res = await checkedFetch(url, options);
     const buf = await res.arrayBuffer();
