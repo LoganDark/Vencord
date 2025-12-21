@@ -38,8 +38,6 @@ export type SettingsPluginUiElements = {
 };
 
 export interface Settings {
-    autoUpdate: boolean;
-    autoUpdateNotification: boolean,
     useQuickCss: boolean;
     eagerPatches: boolean;
     blockPhoenix: boolean;
@@ -89,8 +87,6 @@ export interface Settings {
 }
 
 const DefaultSettings: Settings = {
-    autoUpdate: true,
-    autoUpdateNotification: true,
     useQuickCss: true,
     themeLinks: [],
     blockPhoenix: true,
