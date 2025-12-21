@@ -34,16 +34,6 @@
     background-color: var(--background-base-lowest);
 }
 
-.vc-cloud-icon-with-button {
-    display: flex;
-    gap: 0.5em;
-    padding-inline: 0.5em 1em;
-}
-
-.vc-cloud-button-icon {
-    height: 1.25em;
-}
-
 .vc-settings-switches {
     display: grid;
     gap: 8px;
