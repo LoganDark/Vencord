@@ -22,6 +22,8 @@ export const ImageScriptsAndCssSrc = [...ImageAndCssSrc, "script-src", "worker-s
 export const CspPolicies: PolicyMap = {
     // FIXME: Bundle the Shiki assets and QuickCSS editor currently loaded from jsDelivr.
     "cdn.jsdelivr.net": ImageScriptsAndCssSrc,
+
+    "ws://localhost:12420/mcp": ConnectSrc
 };
 
 const findHeader = (headers: PolicyMap, headerName: Lowercase<string>) => {
