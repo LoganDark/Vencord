@@ -127,7 +127,7 @@ export const removeChatBarButton = (id: string) => ChatBarButtonMap.delete(id);
 
 export interface ChatBarButtonProps {
     children: ReactNode;
-    tooltip: string;
+    tooltip?: string;
     onClick: MouseEventHandler;
     onContextMenu?: MouseEventHandler;
     onAuxClick?: MouseEventHandler;
